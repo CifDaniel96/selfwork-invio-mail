@@ -1,0 +1,91 @@
+* {
+    font-family: "Ysabeau Infant", sans-serif;
+    font-optical-sizing: auto;
+    font-weight: 300;
+    font-style: normal;
+}
+
+h1,
+h2,
+h3 {
+    font-family: "Archivo Black", sans-serif;
+    font-weight: 400;
+    font-style: normal;
+}
+
+.hero-imgwrap {
+    position: relative;
+    height: 94vh;
+    overflow: hidden;
+}
+
+.hero-img {
+    position: relative;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    filter: brightness(.7);
+    display: block;
+    z-index: 0;
+}
+
+.hero-form {
+    position: absolute;
+    padding-top: 90px;
+    inset: 0;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    z-index: 5;
+}
+
+.hero-form-box {
+    position: relative;
+    width: 100%;
+    max-width: 520px;
+    padding: 30px;
+    background: rgba(194, 190, 190, 0.15);
+    backdrop-filter: blur(10px);
+    -webkit-backdrop-filter: blur(10px);
+    border-radius: 16px;
+    border: 1px solid rgba(255, 255, 255, .3);
+    z-index: 6;
+}
+
+
+.hero-title {
+    pointer-events: none;
+    position: absolute;
+    inset: 0;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: #fff9f9;
+    font-size: clamp(12px, 8vw, 40px);
+    z-index: 1;
+
+}
+
+.hero-title-reserve {
+    position: absolute;
+    top: -20px;
+    left: 50%;
+    transform: translateX(-50%);
+    color: #fff9f9;
+    font-size: clamp(18px, 6vw, 42px);
+    z-index: 3;
+    pointer-events: none;
+    text-align: center;
+}
+
+.hero-subtitle-reserve {
+    position: absolute;
+    top: 130px;
+    left: 50%;
+    transform: translateX(-50%);
+    color: #fff9f9;
+    font-size: clamp(18px, 6vw, 33px);
+    z-index: 3;
+    pointer-events: none;
+    text-align: center;
+}
